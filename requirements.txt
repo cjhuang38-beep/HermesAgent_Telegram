@@ -1,0 +1,5 @@
+git+https://github.com/NousResearch/hermes-agent.git
+python-telegram-bot>=21.0
+gradio>=4.0
+pyyaml>=6.0
+python-dotenv>=1.0
